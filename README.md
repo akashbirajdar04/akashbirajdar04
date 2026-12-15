@@ -1,196 +1,262 @@
-# 👋 Hi, I'm Akash Birajdar
+<!-- 1. Header Banner -->
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:7C3AED&height=200&section=header&text=Akash%20Sanjay%20Birajdar&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20(MERN)&descAlignY=58&descSize=17"
+    alt="Akash Sanjay Birajdar - Full-Stack Software Engineer (MERN) banner"
+    width="100%"
+  />
+</div>
 
-### MERN Stack Developer • Backend Engineer • AI Enthusiast
+<!-- 2. Animated Typing Line -->
+<div align="center">
+  <a href="https://github.com/akashbirajdar04">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;MERN+Stack+Engineer;DevOps+Enthusiast;Open-Source+Contributor"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;MERN+Stack+Engineer;DevOps+Enthusiast;Open-Source+Contributor"
+      />
+      <img
+        src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;MERN+Stack+Engineer;DevOps+Enthusiast;Open-Source+Contributor"
+        alt="Typing animation cycling Full-Stack Developer, MERN Stack Engineer, DevOps Enthusiast, Open-Source Contributor"
+      />
+    </picture>
+  </a>
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Backend+Engineer;Building+AI-Powered+Applications;Node.js+%7C+React+%7C+MongoDB+%7C+Redis;Always+Learning+Something+New" alt="Typing SVG" />
-</p>
+<br />
 
----
+<!-- 3. Short About Me -->
+## About Me
 
-# 🚀 About Me
-
-I'm a passionate Full Stack Developer focused on building scalable backend systems, AI-powered applications, and modern web experiences.
-
-I enjoy working at the intersection of
-
-```text
-Real-World Problems
-        ↓
-Backend Engineering
-        ↓
-Scalable Systems
-        ↓
-AI-Powered Solutions
-```
-
-Currently exploring System Design, AI Engineering, Cloud Technologies, and Open Source while strengthening my problem-solving skills.
-
----
-
-# 🔥 Featured Projects
-
-## 🚀 PerafAI
-
-AI-powered Web Performance Analyzer that combines Lighthouse audits with backend telemetry to generate intelligent performance insights.
-
-### Highlights
-
-* 🤖 AI Performance Analysis
-* 📊 Lighthouse Reports
-* ⚡ Redis Caching
-* 🔍 RAG Pipeline
-* 📡 OpenTelemetry SDK
-* 🔐 JWT Authentication
-
-🌐 **Live Demo:**
-prfai.vercel.app
-
-💻 **Repository:**
-https://github.com/akashbirajdar04/prfai
+I'm **Akash Sanjay Birajdar**, a **Full-Stack Software Engineer (MERN)** with **2+ years** of hands-on full-stack experience.
+I'm currently pursuing a **B.Tech in Computer Science & Business Systems** at **Kolhapur Institute of Technology** (2023–2027, CGPA **7.5/10**).
+I build production-ready web applications, AI-assisted developer tools, and automated CI/CD workflows across Docker and AWS EC2.
+I actively contribute to open-source projects and sharpen my problem-solving on LeetCode.
 
 ---
 
-## 🏨 NexHostel
+<!-- 4. Tech Stack -->
+## Tech Stack
 
-A Smart Hostel & Mess Management Platform for students, hostel owners, and administrators.
+<div align="center">
 
-### Highlights
+**Languages**
 
-* 🏠 Multi-role Authentication
-* ⚡ Redis Caching
-* ☁️ Cloudinary Integration
-* 📱 Real-time Notifications
-* 🔐 Secure REST APIs
+![Java](https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=60A5FA)
+![C](https://img.shields.io/badge/C-1E293B?style=for-the-badge&logo=c&logoColor=60A5FA)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=FACC15)
+![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&logo=databricks&logoColor=60A5FA)
+![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=60A5FA)
 
-🌐 **Live Demo:**
-https://YOUR-NEXHOSTEL-LIVE-LINK
+**Frontend**
 
-💻 **Repository:**
-https://github.com/akashbirajdar04/project
+![React](https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 
----
+**Backend**
 
-## 📦 AI-Perf SDK
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80)
+![Express](https://img.shields.io/badge/Express-1E293B?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![JWT](https://img.shields.io/badge/JWT-1E293B?style=for-the-badge&logo=jsonwebtokens&logoColor=A78BFA)
+![WebSockets](https://img.shields.io/badge/WebSockets-1E293B?style=for-the-badge&logoColor=FFFFFF)
 
-A Node.js SDK for automatically collecting performance metrics using OpenTelemetry.
+**Databases**
 
-💻 **Repository:**
-https://github.com/akashbirajdar04/prfai/tree/main/ai-perf-sdk
+![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=for-the-badge&logo=mongodb&logoColor=4ADE80)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+![Redis](https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&logo=redis&logoColor=F87171)
 
----
+**DevOps / Cloud**
 
-# 💻 Tech Stack
+![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=38BDF8)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(CI/CD)-1E293B?style=for-the-badge&logo=githubactions&logoColor=60A5FA)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-1E293B?style=for-the-badge&logo=amazonwebservices&logoColor=FBBF24)
+![NGINX](https://img.shields.io/badge/NGINX-1E293B?style=for-the-badge&logo=nginx&logoColor=4ADE80)
 
-### Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge\&logo=tailwind-css)
-
-### Backend
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge\&logo=express)
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis)
-
-### Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman)
+</div>
 
 ---
 
-# 📈 Currently Learning
+<!-- 5. Featured Projects -->
+## Featured Projects
 
-| Building          | Exploring        | Improving     |
-| ----------------- | ---------------- | ------------- |
-| MERN Applications | AI Engineering   | System Design |
-| Backend APIs      | Docker           | DSA           |
-| Scalable Services | Cloud Deployment | Open Source   |
-
----
-
-# 🏆 Achievements
-
-* 💯 Solved 250+ DSA Problems
-* 🚀 Built Multiple Full Stack Projects
-* 🌱 Continuously Learning Backend & AI
-* 🤝 Open Source Contributor
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **DevOpsPilot (HealOps)** | Autonomous self-healing CI/CD GitHub App agent that diagnoses failed workflows, verifies patches in a sandbox, and opens Pull Requests. | `Node.js` `Probot` `AST/Babel` `Groq` `Docker` `AWS EC2` | [GitHub](https://github.com/akashbirajdar04/DevOpsPilot) |
+| **PerafAI** | Solo full-stack AI web performance analyzer pairing Lighthouse audits with a RAG pipeline on Pinecone and Groq Llama 3.3. | `React` `Next.js` `Node.js` `Express` `RAG` `Pinecone` `Groq Llama 3.3` `Lighthouse` | [Live](https://prfai.vercel.app) |
+| **NexHostel** | Full-stack campus and hostel management platform with real-time updates, background job queues, caching, and media management. | `MERN` `Redis` `Bull.js` `Socket.IO` `Cloudinary` | [GitHub](https://github.com/akashbirajdar04/nexhostel) |
 
 ---
 
-# 📊 GitHub Analytics
+<!-- 6. Open-Source Contributions -->
+## Open-Source Contributions (2026 – Present)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-</p>
+- **[`vscode-dbml-previewer`](https://github.com/OWNER/vscode-dbml-previewer)** — Open-source contributor
+- **[`Contribute-To-This-Project`](https://github.com/OWNER/Contribute-To-This-Project)** — Open-source contributor
+- **[`blueprin-sdk`](https://github.com/OWNER/blueprin-sdk)** — Open-source contributor
+- **[`caphne-studybuddy`](https://github.com/OWNER/caphne-studybuddy)** — Refactored the study-session API and implemented schedule overlap and capacity validation
 
 ---
 
-# 🌐 Connect With Me
+<!-- 7. GitHub Stats -->
+## GitHub Stats
 
-<p align="center">
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=akashbirajdar04&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=A78BFA&text_color=E2E8F0"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api?username=akashbirajdar04&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=4F46E5&icon_color=6366F1&text_color=1E293B"
+    />
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=akashbirajdar04&show_icons=true&hide_border=true&title_color=6366F1&icon_color=7C3AED"
+      alt="Akash Birajdar's GitHub Stats"
+      height="165"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akashbirajdar04&layout=compact&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=E2E8F0"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akashbirajdar04&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=4F46E5&text_color=1E293B"
+    />
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashbirajdar04&layout=compact&hide_border=true&title_color=6366F1"
+      alt="Akash Birajdar's Top Languages"
+      height="165"
+    />
+  </picture>
+</div>
 
-<a href="https://github.com/akashbirajdar04">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+<br />
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN_ID">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="[https://YOUR_PORTFOLIO_URL](https://portfolio-chi-ten-bl35vqt2s8.vercel.app/)">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"/>
-</a>
-
-<a href="mailto:akashbirajdar@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="[https://YOUR_RESUME_LINK](https://drive.google.com/file/d/1-KKjDlqRtnyd_p-dJS1ESpZv7yJS9jfT/view?usp=drive_link)">
-<img src="https://img.shields.io/badge/Resume-PDF-red?style=for-the-badge"/>
-</a>
-
-</p>
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com?user=akashbirajdar04&hide_border=true&background=0D1117&ring=7C3AED&fire=6366F1&currStreakLabel=A78BFA&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://streak-stats.demolab.com?user=akashbirajdar04&hide_border=true&background=FFFFFF&ring=4F46E5&fire=6366F1&currStreakLabel=4F46E5&sideLabels=1E293B&currStreakNum=0F172A&sideNums=0F172A&dates=475569"
+    />
+    <img
+      src="https://streak-stats.demolab.com?user=akashbirajdar04&hide_border=true&ring=6366F1&fire=7C3AED&currStreakLabel=6366F1"
+      alt="Akash Birajdar's GitHub Streak Stats"
+    />
+  </picture>
+</div>
 
 ---
 
-# 👀 Profile Views
+<!-- 8. LeetCode Stats -->
+## LeetCode
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue" />
-</p>
+<div align="center">
+  <a href="https://leetcode.com/u/pyEKnhr99O">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://leetcard.jacoblin.cool/pyEKnhr99O?theme=dark&font=Fira%20Code&ext=contest"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://leetcard.jacoblin.cool/pyEKnhr99O?theme=light&font=Fira%20Code&ext=contest"
+      />
+      <img
+        src="https://leetcard.jacoblin.cool/pyEKnhr99O?theme=dark&font=Fira%20Code&ext=contest"
+        alt="Akash Birajdar's LeetCode Stats - 350+ problems solved"
+      />
+    </picture>
+  </a>
+  <br />
+  <a href="https://leetcode.com/u/pyEKnhr99O">
+    <img
+      src="https://img.shields.io/badge/LeetCode-350%2B_Problems_Solved-6366F1?style=for-the-badge&logo=leetcode&logoColor=white"
+      alt="LeetCode 350+ Problems Solved"
+    />
+  </a>
+</div>
 
 ---
 
-> **"Great software isn't just about writing code—it's about solving meaningful problems with scalable solutions."**
+<!-- 9. Contribution Snake Animation -->
+## Contribution Graph
 
-Here are some ideas to get you started:
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/akashbirajdar04/akashbirajdar04/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/akashbirajdar04/akashbirajdar04/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/akashbirajdar04/akashbirajdar04/output/github-contribution-grid-snake.svg"
+      alt="GitHub contribution snake animation"
+    />
+  </picture>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<!-- 10. Connect With Me -->
+## Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/akash-birajdar-9475a0281">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn profile"
+    />
+  </a>
+  <a href="https://leetcode.com/u/pyEKnhr99O">
+    <img
+      src="https://img.shields.io/badge/LeetCode-4F46E5?style=for-the-badge&logo=leetcode&logoColor=white"
+      alt="LeetCode profile"
+    />
+  </a>
+  <a href="https://portfolio-chi-ten-bl35vqt2s8.vercel.app">
+    <img
+      src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"
+      alt="Personal portfolio website"
+    />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img
+      src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Email Akash"
+    />
+  </a>
+</div>
+
+---
+
+<!-- 11. Footer -->
+<div align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=akashbirajdar04&label=Profile%20Views&color=6366f1&style=flat-square"
+    alt="GitHub profile views counter"
+  />
+  <br /><br />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:7C3AED&height=100&section=footer"
+    alt="Footer animated wave"
+    width="100%"
+  />
+</div>
+
